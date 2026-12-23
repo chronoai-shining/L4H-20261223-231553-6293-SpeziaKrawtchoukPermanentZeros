@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The size parameter n is the count of rows and columns. Feinsilver and Kocik index by homogeneous degree n−1 at positive sizes. Size zero has an empty index type. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "size",
+      "conclusion": "The size parameter n is the count of rows and columns. Feinsilver and Kocik index by homogeneous degree n−1 at positive sizes. Size zero has an empty index type.",
+      "definitions": "The size parameter n is the count of rows and columns. Feinsilver and Kocik index by homogeneous degree n−1 at positive sizes. Size zero has an empty index type.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source indexes rows and columns from 1 through n. Subtract one from both to obtain exactly Fin n × Fin n. Row i is the extracted degree and column j specifies the exponents. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "indices",
+      "conclusion": "The source indexes rows and columns from 1 through n. Subtract one from both to obtain exactly Fin n × Fin n. Row i is the extracted degree and column j specifies the exponents.",
+      "definitions": "The source indexes rows and columns from 1 through n. Subtract one from both to obtain exactly Fin n × Fin n. Row i is the extracted degree and column j specifies the exponents.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero-based i and j, C(n−1,i) times the k-th hypergeometric term is (−2)^k C(j,k) C(n−1−k,i−k). This is also the coefficient obtained by expanding (1+x)^(n−1−j)((1+x)−2x)^j, hence the assigned signed binomial convolution. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "entry",
+      "conclusion": "At zero-based i and j, C(n−1,i) times the k-th hypergeometric term is (−2)^k C(j,k) C(n−1−k,i−k). This is also the coefficient obtained by expanding (1+x)^(n−1−j)((1+x)−2x)^j, hence the assigned signed binomial convolution.",
+      "definitions": "At zero-based i and j, C(n−1,i) times the k-th hypergeometric term is (−2)^k C(j,k) C(n−1−k,i−k). This is also the coefficient obtained by expanding (1+x)^(n−1−j)((1+x)−2x)^j, hence the assigned signed binomial convolution.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A valid coefficient term requires 0≤k≤i and 0≤k≤j. Since i and j are less than n, all falling denominator factors up to that bound in the terminating hypergeometric comparison are nonzero. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "termination",
+      "conclusion": "A valid coefficient term requires 0≤k≤i and 0≤k≤j. Since i and j are less than n, all falling denominator factors up to that bound in the terminating hypergeometric comparison are nonzero.",
+      "definitions": "A valid coefficient term requires 0≤k≤i and 0≤k≤j. Since i and j are less than n, all falling denominator factors up to that bound in the terminating hypergeometric comparison are nonzero.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For each permutation of Fin n the matrix permanent multiplies one entry from each row, sums those products without permutation signs and retains the signs of the entries. The unique empty permutation contributes one. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "permanent",
+      "conclusion": "For each permutation of Fin n the matrix permanent multiplies one entry from each row, sums those products without permutation signs and retains the signs of the entries. The unique empty permutation contributes one.",
+      "definitions": "For each permutation of Fin n the matrix permanent multiplies one entry from each row, sums those products without permutation signs and retains the signs of the entries. The unique empty permutation contributes one.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The Lean equivalence retains both claims. A zero must have residue two or three, and each of those residues implies zero. The pinned reduction establishes only the latter implication unconditionally. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "iff",
+      "conclusion": "The Lean equivalence retains both claims. A zero must have residue two or three, and each of those residues implies zero. The pinned reduction establishes only the latter implication unconditionally.",
+      "definitions": "The Lean equivalence retains both claims. A zero must have residue two or three, and each of those residues implies zero. The pinned reduction establishes only the latter implication unconditionally.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The remainder test n % 4 = 2 or 3 uses the two listed classes. Sizes zero and one have permanent one, while sizes two and three give zero directly. The n=0 convention is empty, so it imposes no coefficient obligation.",
+      "clause": "residues",
+      "conclusion": "The remainder test n % 4 = 2 or 3 uses the two listed classes. Sizes zero and one have permanent one, while sizes two and three give zero directly.",
+      "definitions": "The remainder test n % 4 = 2 or 3 uses the two listed classes. Sizes zero and one have permanent one, while sizes two and three give zero directly.",
+      "dependencies": "This clause uses integer arithmetic, natural binomial coefficients and finite matrix operations, with the specific operation covered by the elaborated pinned Mathlib imports.",
+      "hypotheses": "The one-based indices of the original become finite zero-based row and column indices; the nonnegative size never imposes a further assumption. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "nonvacuity": "The size-one matrix is [1] by coefficient extraction and the size-two matrix is [1,1;1,−1]. The latter tests the signs; the empty permanent and determinant are one.",
+      "quantifiers": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "scope_and_credit": "The exact source is Stefano Spezia’s OEIS A397445 revision fifteen. The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0ab0684d34e12df46df6378ba10a22b7d89a1e38f22b5201dd6b5c52d3dba027",
+  "repository": "lean4human/L4H-20261223-231553-6293-SpeziaKrawtchoukPermanentZeros",
+  "reviewer_operation": "site-review-PuG9Uj_SEmqsVxeFQ-WBdp-Fni6HNBZd-9CO-mywnws",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The quantified conjecture covers all natural sizes and all four remainders. The validated signed reversal proves only a sufficient criterion, and the new point retains the converse. Line eleven is a conjecture covering both directions. The two known vanishing classes follow from reversing columns, which multiplies row i by (−1)^i. This leaves the converse intact. The assigned text and Lean keep both directions and include size zero with permanent one.",
+  "source_digest": "f1fcc3613cb410639443379bfbab5b62fbc053ef53355d1db551bdcdffbe6396",
+  "target_id": "proposition"
+}
