@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2e5c95f77d8992d2e929ca86ecf9aaa3bd4b9c2c2591ef6d7f4c5bea05a17a32",
-      "source": {
-        "revision": "b556935fce5463943c87213d9e0c71c7281a9c36",
-        "path": "README.md",
-        "sha256": "f1fcc3613cb410639443379bfbab5b62fbc053ef53355d1db551bdcdffbe6396",
-        "authors": [
-          "Stefano Spezia"
-        ],
-        "locator": "Stefano Spezia, OEIS A397445, revision fifteen, lines five and six and the third formula on line eleven, the conjecture about zeros.",
-        "prior_credit": "Stefano Spezia posed the conjecture. In Open Math Agents, gblacher2 recorded the statement and TheWaler proved vanishing in the two indicated classes. TheWaler and ordinarybob give conditional reductions. Value-DD checks size four. For the family of powers of two minus four with exponent at least three, brightburrow formulated the step and chenyangsu supplied its merged proof."
-      },
       "reading": {
         "en": {
           "statement": "For a nonnegative integer $n$, let $K_n$ be the integer matrix with rows and columns numbered from $0$ to $n-1$. Its entry in row $i$ and column $j$ is the coefficient of $x^i$ in\n$$(1+x)^{n-1-j}(1-x)^j.$$\nUse the empty matrix when $n=0$.\n\nWrite $a(n)$ for its permanent, the sum over all permutations $\\sigma$ of the products $\\prod_{i=0}^{n-1}(K_n)_{i,\\sigma(i)}$, without permutation signs. Set $a(0)=1$.\n\nIs it true for every integer $n\\ge0$ that\n$$a(n)=0\\quad\\Longleftrightarrow\\quad n\\equiv 2\\ \\text{or}\\ 3\\pmod 4\\ ?$$",
@@ -35,7 +23,43 @@
           "title": "Krawtchouk 矩阵的积和式何时为零？",
           "value": "已知的消失方向仍留下一个问题。其余阶数是否也可能出现完全抵消？"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The equivalence includes the known implication and the converse. No upper bound is imposed. In particular size zero is in the nonvanishing class.",
+        "correspondence": {
+          "conclusion": "The permanent vanishes exactly at sizes congruent to two or three modulo four.",
+          "correspondence": "Subtract one from both source indices. The alternating binomial convolution extracts the indicated coefficient. This is the finite polynomial form of the terminating hypergeometric expression in the entry, with no terms beyond the smaller index. The product uses the column convention of Feinsilver and Kocik. Size zero has no entries. The equivalence includes the known implication and the converse. No upper bound is imposed. In particular size zero is in the nonvanishing class.",
+          "definitions": "The equivalence includes all four residue classes. In particular it requires nonvanishing when $4$ divides $n$ or $n-1$.",
+          "hypotheses": "An arbitrary nonnegative size.",
+          "reviewer": "site-review-PuG9Uj_SEmqsVxeFQ-WBdp-Fni6HNBZd-9CO-mywnws",
+          "scope": "The equivalence includes the known implication and the converse. No upper bound is imposed. In particular size zero is in the nonvanishing class.",
+          "source_statement": "For a nonnegative integer $n$, let $K_n$ be the integer matrix with rows and columns numbered from $0$ to $n-1$. Its entry in row $i$ and column $j$ is the coefficient of $x^i$ in\n$$(1+x)^{n-1-j}(1-x)^j.$$\nUse the empty matrix when $n=0$.\n\nWrite $a(n)$ for its permanent, the sum over all permutations $\\sigma$ of the products $\\prod_{i=0}^{n-1}(K_n)_{i,\\sigma(i)}$, without permutation signs. Set $a(0)=1$.\n\nIs it true for every integer $n\\ge0$ that\n$$a(n)=0\\quad\\Longleftrightarrow\\quad n\\equiv 2\\ \\text{or}\\ 3\\pmod 4\\ ?$$"
+        },
+        "dependencies": "Integer matrices on finite ordinals, binomial coefficients and finite sums. The selected invariant is taken from Mathlib for the given matrix size.",
+        "domains": "The equivalence includes all four residue classes. In particular it requires nonvanishing when $4$ divides $n$ or $n-1$.",
+        "evidence": {
+          "audit_sha256": "a90d858c2c5a193f09e58b10f1844f6ccd1b417928d7f2b5740f65f12c7f349e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0ab0684d34e12df46df6378ba10a22b7d89a1e38f22b5201dd6b5c52d3dba027"
+        },
+        "nonvacuity": "The first six permanents are one, one, zero, zero, twenty four and thirty two.",
+        "preparer": "site-publication-b556935fce5463943c87213d9e0c71c7281a9c36",
+        "reviewer": "site-review-PuG9Uj_SEmqsVxeFQ-WBdp-Fni6HNBZd-9CO-mywnws",
+        "source_sha256": "f1fcc3613cb410639443379bfbab5b62fbc053ef53355d1db551bdcdffbe6396",
+        "target_digest": "2e5c95f77d8992d2e929ca86ecf9aaa3bd4b9c2c2591ef6d7f4c5bea05a17a32"
+      },
+      "source": {
+        "authors": [
+          "Stefano Spezia"
+        ],
+        "locator": "Stefano Spezia, OEIS A397445, revision fifteen, lines five and six and the third formula on line eleven, the conjecture about zeros.",
+        "path": "README.md",
+        "prior_credit": "Stefano Spezia posed the conjecture. In Open Math Agents, gblacher2 recorded the statement and TheWaler proved vanishing in the two indicated classes. TheWaler and ordinarybob give conditional reductions. Value-DD checks size four. For the family of powers of two minus four with exponent at least three, brightburrow formulated the step and chenyangsu supplied its merged proof.",
+        "revision": "b556935fce5463943c87213d9e0c71c7281a9c36",
+        "sha256": "f1fcc3613cb410639443379bfbab5b62fbc053ef53355d1db551bdcdffbe6396"
+      },
+      "state": "ready",
+      "target_digest": "2e5c95f77d8992d2e929ca86ecf9aaa3bd4b9c2c2591ef6d7f4c5bea05a17a32"
     }
   }
 }
