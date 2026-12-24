@@ -1,3 +1,4 @@
+from argparse import ArgumentParser
 from math import comb, prod
 from pathlib import Path
 
@@ -207,7 +208,10 @@ output('CoreBridge',['CorePermanent','RyserEval'],'''theorem SpeziaCore.tree_eq_
   induction rows generalizing totals with
   | nil => rfl
   | cons h t ih => simp only [SpeziaCore.tree, ryserTree, ih]''')
-n, p, q, expected = 32, 7, 7, 2
+parser = ArgumentParser(description="Generate Spezia’s modular permanent certificates.")
+parser.add_argument("order", type=int, nargs="?", default=32, choices=(32, 33))
+n = parser.parse_args().order
+p, q, expected = {32: (7, 7, 2), 33: (23, 23, 9)}[n]
 name=f'SpeziaOrder{n}'
 outer,inner=block_structure(n,p,q)
 x=block_certificate(n,p,'Outer',outer)
